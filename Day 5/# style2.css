@@ -1,0 +1,13 @@
+/*general sibilings*/
+h1 ~ p {
+  color: red;
+}
+/*adjacent sibilings*/
+h1 + p {
+  color: blue;
+}
+/* identity selector and group selector */
+#p2,
+#p3 {
+  color: green;
+}

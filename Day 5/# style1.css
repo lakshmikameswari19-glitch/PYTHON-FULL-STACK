@@ -1,0 +1,25 @@
+body {
+  background-color: rgb(164, 110, 214);
+}
+
+.section1 {
+  background-color: black;
+  color: white;
+}
+
+.section2 {
+  background-color: yellow;
+  color: brown;
+}
+/* decendent selector */
+.section1 h1 {
+  text-align: center;
+  background-color: aqua;
+  color: black;
+}
+
+.section2 > h1 {
+  text-align: center;
+  background-color: red;
+  color: white;
+}

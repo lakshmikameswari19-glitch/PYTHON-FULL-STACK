@@ -1,0 +1,17 @@
+/* universal */
+* {
+  color: burlywood;
+}
+/* element and group */
+p {
+  color: black;
+}
+/* id */
+h1#s {
+  color: aqua;
+  text-decoration: underline;
+}
+h1#e {
+  color: fuchsia;
+  text-decoration: underline;
+}
